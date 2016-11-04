@@ -1,4 +1,5 @@
 **Yipeng Song (Roger)'s weekly update**
+
 Progress of this week: Receive feedback on the problem statement, and we are going to revise it based on the comments we got. "Meet" our client, and get walking knowledge of A-Frame and the tools to do project in a virtual environment. 
 
 Plans for next week: Trying to set up phones based on what our client asked us to say. Revise the problem statement and start working on the requirement document.
