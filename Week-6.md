@@ -1,4 +1,5 @@
 Yipeng Song (Roger)'s weekly update
+We got our problem statement back with a poor grade, which we are pretty unhappy with it since there was only one comment on the draft paper and asked us to revise just one sentence. But fortunately, we met with Kirsten during her office hours and knew that there's some words that confused her (research vs. real product). So Brandon is going to rephrasing the abstract of the paper and try to make it clear to readers. Our plan for next week is to think harder on our requirement document and finish revising the problem statement. My question/problem is, since we need to satisfy both of our client and our instructors, I am curious is there any suggestions to meet their goals because they might have different requirements.
 
 Charles Siebert's weekly update
 
