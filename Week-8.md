@@ -1,3 +1,13 @@
+**Yipeng Song's Weekly Update**
+
+What we've done (Progress): We finished the Tech Review document on Wednesday though I felt kind of rush. We also make full use of the lecture time on Thursday to work on the design document. We submitted a bare bone of the document and put a brief intro for the document. Our client told us some technologies that other groups have used to track the performance through web-browsers which will be helpful for our documents.
+
+Plan: Our plan for next week is to at least have a draft of the design document, and start working on our poster. 
+
+Problem: We did not have too many problems this week, but since next week is Thanksgiving, it might be a little hard for us to meet together. So we should do as much as we can before we leave campus.
+
+
+
 **Charles Siebert's Weekly Update**
 
 This week, we were unable to properly finish the Technology Review in time on Monday. We received an extension on the assignment so we can finish the assignment and turned it in on Wednesday at noon through the GitHub repository. One of the classes this week was cancelled, which gave us some time to look through the sections of the Design Document, and determine which parts of the system we need to describe in detail. During the cancelled class time, we were able to commit a bare bones document to start off with the Design Document to our GitHub repository. We talked with our client and discussed some technologies that their other teams have used to track the performance metrics through web-browsers on phones, which led us to some good information to include and discuss in the documents.
