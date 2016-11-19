@@ -1,4 +1,4 @@
-Yipeng Song (Roger)'s update:
+**Yipeng Song (Roger)'s update:**
 
 We finished the requirement document and send it to our client last Thursday. But unfortunately, we did not hear back from him till this Wednesday, we revised the paper based on the suggestions our client gave us and emailed him back on Thursday morning. Since Brandon would be out of town during the long weekend, we decided to sign the paper before we get the signature from our client. So out TAs should receive two copies of the last page, one with all members signed and another one with our client signed. 
 
@@ -6,3 +6,7 @@ Our plan for next week is to finish the tech review document, each of us should 
 
 The biggest problem we are facing right now is that we are short of time working on the Tech review document since we didn't hear from our client until this Wednesday. We probably need more time to think it over how to break our project down into different pieces. Let's see how things go in the next few days, and hopefully we are able to finish it on time.
 
+**Charles Siebert's weekly update**
+This week, I worked on the revisions of the Requirements Document with our client, discussing some issues that were unclear, or heeding his advice on the length of certain sprints that we have planned out in our timeline for our project. Though we tried to have revisions and a final version turned in on Friday the previous week, it's good that we were able to discuss some pertinent details and concerns that our client had. Aside from this, we worked on discussing the parts of the Technology Review that we have to put together, all in which we have 3 parts that we are responsible for.
+
+Our plan for the next week is finishing the Tech Review, which is due on Monday, and start the planning process for our Design Document. We have a meeting with our client on Monday to discuss in detail some of the technologies we need to utilize based on the constraints of our specific project. Overall, the biggest challenge we faced was finishing the revisions for the Requirements Document while simultaneously attempting to piece together the things we need to write for the tech review. The added time to send the document back for clarification and confirmation on the unclear sections will add some time to the process.
