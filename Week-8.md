@@ -14,7 +14,8 @@ This week, we were unable to properly finish the Technology Review in time on Mo
 
 This coming week, we have to prepare for the last few assignments for this term, of which include the Design Document, Progress Report (Term 1) and the poster, which are all pretty time consuming. Currently our focus is getting the first revision of the Design Document out as soon as possible to get revisions and feedback as early as we can to avoid the situation we ran into with the Requirements Document (time delays between revisions caused some issues). Though this is Turkey Week next week, I will have some time to work on this during the times I get tired of my family. We didn't run into any pressing issues this week, but I do think we will have some trouble finding time during dead week and finals week to finish all of the stuff to end this term. It's essential we get some of the pressing matters finished as soon as possible.
 
-*Branden's Weekly Update*
+**Branden's Weekly Update**
+
 This week we submitted our Tech Document though some requirements came to light last minute, so the final turned in draft was a bit rushed and possibly contained some grammatical errors(on my end). That being said, the final draft was able to cover what it needed to cover and additionally left room for some changes me might run into further down the road of our project when we actually get to the implementation portion. We talked with our client and 1) talked about some applications that we are free to either use or find alternatives for and 2) talked about the applications we would need to use and cannot find change.
 Our plan for next week is the finish our draft for our design document and start working on our poster as well. 
 No issues this week, hopefully we can get some solid work done despite it being thanksgiving weekend.   
