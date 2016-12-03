@@ -12,7 +12,7 @@ Plan for the next week: Since it is getting close to the end of the term, we are
 
 Problems: I still find a little short of time of getting everything done with high quality. Since each of us has a busy term, I think all of us may expect more time to work on these assignments. But that should not be a big deal, and we should make full use of our time and finish it strong!
 
-**Branden Berlin's Weekly Update **
+** Branden Berlin's Weekly Update **
 
 Progress: In this past week, I was able to finally finish the edits to the original Problem Statement to make our purpose for this project more clear and turn it in. Additionally, we completed our portions for the Technical Document and got that signed by our client.
 
