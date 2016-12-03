@@ -6,3 +6,4 @@ Welcome to the CS_Capstone_VR-AR_In_Our_Pocket wiki!
 ### [Week 7](https://github.com/Rogersyp/CS_Capstone_VR-AR_In_Our_Pocket/wiki/Week-7)
 ### [Week 8](https://github.com/Rogersyp/CS_Capstone_VR-AR_In_Our_Pocket/wiki/Week-8)
 ### [Week 9](https://github.com/Rogersyp/CS_Capstone_VR-AR_In_Our_Pocket/wiki/Week-9)
+### [Week 10](https://github.com/Rogersyp/CS_Capstone_VR-AR_In_Our_Pocket/wiki/Week-10)
