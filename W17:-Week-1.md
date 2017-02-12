@@ -9,3 +9,6 @@ This first week of winter term was spent going over what we had done over winter
 For the coming week, we want to be able to make sure we are all on the same page with the ability to get a webpage up and running so we can each start various tests individually. We also want to meet with our client in hopes of finding a good place to start. 
 
 **Yipeng Song (Roger)'s weekly update**
+During the first week of this term, we meet and go over what we've done in the winter break to keep everyone on the same page. Personally, I spent some time finding resources for graphic programming since I never did it before. Also, I read a bunch of paper on how to develop an Android application and got a chance to try it myself. 
+There is no big problem since the first weeks of this term is to design and test our framework. We are planning to meet with our client and talk about our progress so that we are able to find out if we need to make any changes. 
+However, I am worrying about if I have enough time to spend on our project for the next few weeks since I am in charge of an event of 800 people to celebrate the Chinese New Year. 
