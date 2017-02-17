@@ -6,3 +6,11 @@ We need to iron out who will be taking care of handling all of the expo informat
 
 **Branden Berlin's Weekly Update**
 This week Charles went over teaching us how to work with graphics development and showed us a few projects that utilized graphics dev that he had worked on before. This gave us an initial understanding of what we should expect when doing this kind of development and it also give us an initial starting point when thinking about how to test. I have also looked into current A-Frame projects such as Kevin Ngo's github project called "Magicavoxel project". Though this is not in line with an application we will be using, We will be able to at least look at this project to better understand the structure of building a world and working with multiple files in A-Frame. Our next steps are to continue room development and figure out who are lead will be when it comes to taking the responsibilities of our CapStone class requirements. 
+
+**Yipeng Song (Roger)'s Weekly Update**
+
+I have couple good news this week. First, our event is finally over! More than 800 people showed up in our event and it turned out to be a huge success! Now, I could finally spend time working on our project. Second, though we are not able to meet with our client this week due to different time zones, we make full use our meeting time and Charles show us some basic skills of graphic programming which gives me a good page of where to start implementation and what I should expect to see when developing and testing. 
+
+I also spend hours reading some related sources on A-Frame websites and play around with these. They are pretty fun to play with and very straightforward and easy to understand. Once I hammer it down, it will save me a lot of time in real development process.
+
+During the TA meeting, we go over all assignment dues, and make a rough plan for each one. Since everything for midterm release will be due by the end of week 6. We should at least finish our initial implementation by next week and start revising all documents and record a video. 
