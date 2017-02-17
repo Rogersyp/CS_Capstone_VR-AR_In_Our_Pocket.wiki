@@ -11,3 +11,9 @@ This week we were not able to meet with our client but we were able to utilize o
 For next week, we hope to actually meet with our client to discuss our plan moving forward and to hopefully get some input on our changes as well as his idea on where to go from here. We want to get the green light as soon as possible so we can spend the rest of this term actually delving in to issues. 
 
 **Yipeng Song (Roger)'s Weekly Update**
+
+Our Team meet this week to discuss how we are going to design our project. We come up with an idea to create rooms where each room is going to test a graphic programming feature. By doing this, we are able to check the data when the program is executing, mainly the CPU and GPU consuming, and therefore to find the limits of mobile devices. Besides, we also find a better way to get our own webpage setup. Instead of using Apache, we are going to using the OSU server, and push our code into the home directory, which is called "public_html". It will save us a lot of time since we don't need to set up a local one and deal with the IP problem. 
+
+During the TA meeting, we talk over our progress and our plan for testing our project. It seems like we are in a good position to reach our destination. One big challenge for me is that since our event is next week, in which there are more than 800 people I need to take care of, I could hardly find time working on our project. But the good point is, as long as we figure out the design part of our project, I am able to find some time and catch up after my event. 
+
+Our plan for next week is to communicate with our client and make sure our test plan would work. After the confirmation, we should start "creating" these rooms and move forward. 
