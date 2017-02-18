@@ -4,6 +4,8 @@ In this last week 6, we were running around getting the polishing touches ready 
 
 **Branden Berlin's Weekly Update**
 
+Week 6 was dedicated to playing with our foundations to see everything we could do with what we had learned from the previous week. We decided that my room (the initial javascript room) was going to utilize object density and object lighting in addition to pushing the limits of javascript animations. By doing this, we can push these tools to their max and accurately pin-point what it is about these features that might cause our hardware to falter. This is our last week of development before our alpha release so tried to make the features prettier. Next week is dedicated to revisions and the progress report.
+
 **Yipeng Song (Roger)'s Weekly Update**
 
 After getting all of my mid-terms done, I am able to focus on developing our project. In the first days of this week, I played around and tested the two rooms that had been already set up. I found a weird issue on my laptop: When I am in the inspect mode, clicking "Back to Scene" button, the screen did not go back to the scene. Instead, it remained at the same position as the inspect mode (a very high position to bird's-eye view the whole scene). I am not sure if that is a bug creating by us or the framework. 
