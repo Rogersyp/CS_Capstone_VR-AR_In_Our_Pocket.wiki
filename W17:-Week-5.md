@@ -6,6 +6,8 @@ I ran into some issues when attempting to add a component feature that was liste
 
 **Branden Berlin's Weekly Update**
 
+Week 5 is when we started to get some solid programming done. Charles was able to get up the initial room on our index html which hosted two initial rooms containing basic A-Frame features. I then began development on a third room to showcase basic javascript features combined with A-Frame. I also utilized D3’s algorithms to throw around object to be manipulated. This week we were able to get a solid foundation for our alpha showcase, but for the next week we planned to add embellishments.
+
 **Yipeng Song (Roger)'s Weekly Update**
 
 In this week, we get our initial implementation done, which includes a hub page, and first two rooms, one is for testing vertices and the other is for testing animations. Since I had three mid-terms to prepare, I didn't do much this week. But I tried to play around and test the rooms my teammates created, they looked very awesome! Animation and physics both worked instantly. It was almost magical to watch! Just like setting up your first A-Frame scene. 
