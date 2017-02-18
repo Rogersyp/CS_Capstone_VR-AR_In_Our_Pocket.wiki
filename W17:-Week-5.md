@@ -8,4 +8,6 @@ I ran into some issues when attempting to add a component feature that was liste
 
 **Yipeng Song (Roger)'s Weekly Update**
 
-In this week, we get our initial implementation done, which includes a hub page, and first two rooms, one is for testing vertices and the other is for testing animations. 
+In this week, we get our initial implementation done, which includes a hub page, and first two rooms, one is for testing vertices and the other is for testing animations. Since I had three mid-terms to prepare, I didn't do much this week. But I tried to play around and test the rooms my teammates created, they looked very awesome! Animation and physics both worked instantly. It was almost magical to watch! Just like setting up your first A-Frame scene. 
+
+We plan to meet over this weekend and breakdown the remaining tasks: finishing the rest part of alpha build, the progress report, the rough draft of our poster, video presentation, revising all documents. 
