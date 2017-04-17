@@ -1,0 +1,2 @@
+**Branden Berlin's weekly update**
+This week we did not meet with our client, however, we finished the 2nd draft of our poster and I spent more time on Room 3. I've run into an issue where I can't make each sphere their own light source. When hovering over any of the spheres, a light sources appears from one specific sphere instead of the one being hovered over. I hope to get this figured out before testing begins. Next week our group will meet and we will hopefully begin testing and I hope to have this bug fixed.  
