@@ -1,2 +1,6 @@
 **Branden Berlin's weekly update**
 This week we did not meet with our client, however, we finished the 2nd draft of our poster and I spent more time on Room 3. I've run into an issue where I can't make each sphere their own light source. When hovering over any of the spheres, a light sources appears from one specific sphere instead of the one being hovered over. I hope to get this figured out before testing begins. Next week our group will meet and we will hopefully begin testing and I hope to have this bug fixed.  
+
+**Charles Siebert's weekly update**
+
+This week, we worked on ironing out some finals bugs before testing. I worked on finding a proper model to compare against our original, and finding out how many trees I would need to put into the scene when comparing the vertices of each model that needs to be drawn. We are close to finishing the final development so we can test and compare all of our scenes together. Over the next week we plan to get together and discuss the test cases we have, and how we will draw conclusions for the results we see. We need to talk to our client about our draft of our poster, as it will have industry represented logos on the poster, and determine if it is appropriate to display at the convention. However, we are finishing up our last weeks in this project.
