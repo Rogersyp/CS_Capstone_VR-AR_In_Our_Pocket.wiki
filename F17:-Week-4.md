@@ -1,2 +1,7 @@
 **Branden Berlin's weekly update**
+
 This week we spent finishing most of our development before the freeze. We needed to add a few extra rooms to allow us to do additional testing against the purpose of each room, without changing the fundamentals of the originals. Additionally we began some of our testing and gathering of data. We were not able to meet with our client however he was able to send us the approved logo needed for our poster. We hope to finish our coding by Sunday and then finish up our testing mid-next week so we can begin reading the pulled data. Additionally we will submit our final poster for printing and meet together to discuss the next assignment. 
+
+**Yipeng Song's weekly update"
+
+We spent most of the time this week on finishing up the coding part of the project before code freeze. Personally, I was responsible for both iterations of room two. After loading about 10 high resolution textures (each >2M), most mobile browsers will crash when loading the webpage, and a substantial loss in performance happened when loading on desktop browser (usually takes more than 10 seconds to finish loading). We also spent some time this week to finish up our poster and got proved by our client. Our plan for next week is to finish the coding and testing ASAP before code freeze so we can pull down the test data to support our claim. Also, we will have another writing assignment due next week, so we should be ready for that.  
